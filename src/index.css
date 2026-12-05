@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg-main: #08080a;
+  --bg-card: #0f0f13;
+  --bg-card-hover: #16161c;
+  --border-dim: #22222b;
+  --border-red-glow: #ef4444;
+  --text-main: #f4f4f5;
+  --text-muted: #8e8e99;
+  --accent-red: #ef4444;
+  --accent-red-hover: #dc2626;
+  --glow-shadow: 0 0 18px rgba(239, 68, 68, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Red Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #08080a;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a1114;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ef4444;
+}
+
+/* Red Glow effect helpers */
+.red-glow-box {
+  box-shadow: 0 0 25px rgba(239, 68, 68, 0.15), inset 0 0 12px rgba(239, 68, 68, 0.05);
+}
+
+.red-glow-btn:hover {
+  box-shadow: 0 0 16px rgba(239, 68, 68, 0.6);
+  border-color: #ef4444 !important;
+}
